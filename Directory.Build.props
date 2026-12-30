@@ -17,4 +17,7 @@
     <PackageReleaseNotes>$(PackageProjectUrl)/releases/</PackageReleaseNotes>
     <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
   </PropertyGroup>
+  <PropertyGroup>
+    <DisableRecommendedPackage>Meziantou.Analyzer</DisableRecommendedPackage>
+  </PropertyGroup>
 </Project>
